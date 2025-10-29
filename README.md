@@ -34,7 +34,7 @@ It serves as a **learning and reference project** for anyone exploring Terraform
 
 1. **Clone this repository**
    ```bash
-   git clone https://github.com/devopsharshad/Terraform-Basics.git
+   git clone https://github.com/Sonalika960/terraform-Basics.git
    cd Terraform-Basics
    ```
 
